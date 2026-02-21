@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\app",
+    "\\src\\components",
+    "\\src\\components\\forms",
+    "\\src\\components\\results",
+    "\\src\\components\\ui",
+    "\\src\\hooks",
+    "\\src\\services",
+    "\\src\\types"
+  ],
+  "SelectedNode": "\\src\\components\\forms\\IdeaAnalysisForm.tsx",
+  "PreviewInSolutionExplorer": false
+}
